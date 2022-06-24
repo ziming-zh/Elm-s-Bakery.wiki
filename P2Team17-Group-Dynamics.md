@@ -1,6 +1,6 @@
 # P2Team17 Group Dynamics
 
-## Group Meeting 6/25
+## Group Meeting 6/19 (1st for 6th week)
 
 ### Game Theme:
 
