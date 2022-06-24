@@ -40,4 +40,22 @@ Map drawing
 
 extra features
 
+ ## Group Meeting 6/24 (2nd for 6th week)
  
+ ### Revising Game Story 
+ 
+ Cake company, the colors stands for ingredient to make cakes.
+ 
+ ### Redesigning Game Mechanism
+ 
+ stop using the acid and base design
+ 
+ using the color infusion principle instead
+ 
+ ## Group Meeting 6/25 (3rd for 6th week)
+ 
+ ### Work Destribution
+ 
+ Zhou Ziming: Code organization, organizing code structure, devising game story
+ 
+ Liu Qijia
