@@ -2,6 +2,7 @@
 ## Work list
 
 
-- [] Organizing and revising project proposal (6th week) Liu Qijia Zhou Ziming
-- [] Devising Basivc Game maps and features (6th week) Yang Chongye
-- [] Organizing game structure (7th week mid) Zhou Ziming
+
+- [ ] Organizing and revising project proposal (6th week) Liu Qijia Zhou Ziming
+- [ ] Devising Basivc Game maps and features (6th week) Yang Chongye
+- [ ] Organizing game structure (7th week mid) Zhou Ziming
