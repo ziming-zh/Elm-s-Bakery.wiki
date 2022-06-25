@@ -19,6 +19,7 @@ The game setting is that the player is a fairy in a bakery. To satisfy the custo
 * Beginning: The stroy begins with 3 ingredients wwhich is **red, blue and green.** Open the valve and transfuse the cream to get different colors|
 * Color Mixing Mechanism: 
   The color mixing mechanism follows the *Three Raw Color Mixing Principle* in the daily life, where
+  
      * Red + Yellow = Orange
      * Blue + Yellow = Green
      * Blue + Red = Purple
