@@ -15,7 +15,14 @@
 The game setting is that the player is a fairy in a bakery. To satisfy the customers' needs for different flavors of desserts, You have to fly between the tubes and push different types of doors to control the flowing and merging of different creams. Think twice before pushing that door since you may never return back again!
 
 ## Mechanisms
-* Beginning: The stroy begins with 3 ingredients wwhich is red, blue and green. Open the valve and combine them to get different kinds of cream！
+
+* Beginning: The stroy begins with 3 ingredients wwhich is **red, blue and green.** Open the valve and transfuse the cream to get different colors|
+* Color Mixing Mechanism: 
+  The color mixing mechanism follows the *Three Raw Color Mixing Principle* in the daily life, where
+     * Red + Yellow = Orange
+     * Blue + Yellow = Green
+     * Blue + Red = Purple
+     * When all three raw components exist, the cream becomes milky white
 
 
 * Target: A grid is considered as one gram of this type of cream. You need to direct certain amount of specific types to the cake machine to make the cake. (to win this level)
@@ -34,13 +41,13 @@ The game setting is that the player is a fairy in a bakery. To satisfy the custo
   
   * ...
 
-* Door Type:
+* Valve Type:
 
-  * Revolving :![revolving](https://focs.ji.sjtu.edu.cn/git/SilverFOCS-22/p2team17/src/commit/3b879ff55e9ab8c9db32b08c5947b7b0d8c270d1/image-20220625153847715.png)
+  * Revolving :![revolving](p2team17/image-20220625153847715.png)
 
     Rotate with respect to the shaft. Only pushing is allowed, so the standing position of the character is important. 
 
-  * Normal : ![normal](https://focs.ji.sjtu.edu.cn/git/SilverFOCS-22/p2team17/src/commit/3b879ff55e9ab8c9db32b08c5947b7b0d8c270d1/image-20220625155959376.png)
+  * Normal : ![normal](p2team17/image-20220625155959376.png)
 
     Can be opened in both sides. Commonly seen at the mouth of the  icing bag
 
