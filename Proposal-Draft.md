@@ -24,11 +24,11 @@ The game setting is that the player is a fairy in a bakery. To satisfy the custo
 
 * Door Type:
 
-  * Revolving : ![revolving](https://imgtu.com/i/jk8YBd)
+  * Revolving :![revolving](https://imgtu.com/i/jk8YBd)
 
     Rotate with respect to the shaft. Only pushing is allowed, so the standing position of the character is important. 
 
-  * Normal :  ![normal](https://imgtu.com/i/jk8JnH)
+  * Normal : ![normal](https://imgtu.com/i/jk8JnH)
 
     Can be opened in both sides. Commonly seen at the mouth of the  icing bag
 
