@@ -36,11 +36,11 @@ The game setting is that the player is a fairy in a bakery. To satisfy the custo
 
 * Door Type:
 
-  * Revolving :![revolving](p2team17/image-20220625153847715.png)
+  * Revolving :![revolving](https://focs.ji.sjtu.edu.cn/git/SilverFOCS-22/p2team17/src/commit/3b879ff55e9ab8c9db32b08c5947b7b0d8c270d1/image-20220625153847715.png)
 
     Rotate with respect to the shaft. Only pushing is allowed, so the standing position of the character is important. 
 
-  * Normal : ![normal](p2team17/image-20220625155959376.png)
+  * Normal : ![normal](https://focs.ji.sjtu.edu.cn/git/SilverFOCS-22/p2team17/src/commit/3b879ff55e9ab8c9db32b08c5947b7b0d8c270d1/image-20220625155959376.png)
 
     Can be opened in both sides. Commonly seen at the mouth of the  icing bag
 
