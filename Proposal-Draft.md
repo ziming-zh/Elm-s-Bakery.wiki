@@ -28,9 +28,11 @@ The game setting is that the player is a fairy in a bakery. To satisfy the custo
 
 * Magic Power: 
 
-  1. Change the cream to a specific type
-  2. Fly through the valve (neglecting the blade)
-  3. ...
+  * Change the cream to a specific type
+
+  * Fly through the valve (neglecting the blade)
+  
+  * ...
 
 * Door Type:
 
