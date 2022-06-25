@@ -1,4 +1,4 @@
-# P2Team17 Group Dynamics
+# P2Team17 Group Dynamics (Updated Accordingly to Issue #5)
 
 ## Group Meeting 6/19 (1st for 6th week)
 
