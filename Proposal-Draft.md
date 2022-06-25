@@ -34,7 +34,7 @@ The game setting is that the player is a fairy in a bakery. To satisfy the custo
   * Crossroads: If the cream arrives at a crossroad, it will flow into every open fork. (The head of the cream will split to various heads so at last we get several creams with the same length as before)
   * Merging: If two different creams meet with each other, their color will get mixed and a new flavor of cream is produced!
 
-* Magic Power: 
+* Magic Power (Features in the latter levels): 
 
   * Change the cream to a specific type
 
