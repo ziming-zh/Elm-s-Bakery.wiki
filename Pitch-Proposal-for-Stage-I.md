@@ -55,4 +55,4 @@ The game setting is that the player is a fairy in a bakery. To satisfy the custo
   * ...
 ## Stop Motion Video
 
-https://focs.ji.sjtu.edu.cn/git/SilverFOCS-22/p2team17/src/branch/stop-motion-video/mechanism-p2-stop-motion-video.mp4
+https://focs.ji.sjtu.edu.cn/git/SilverFOCS-22/p2team17/src/branch/stop-motion-video/stop-motion-video.mp4
