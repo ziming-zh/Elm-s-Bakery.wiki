@@ -48,7 +48,7 @@ The game setting is that the player is a fairy in a bakery. To satisfy the custo
 
     Rotate with respect to the way of pushing. Note that sometimes the Valve could be pushed *Inside the wall* and never function again.
 
-  * Normal Valve: 
+  * Normal Valve: ![Normal](https://focs.ji.sjtu.edu.cn/git/SilverFOCS-22/p2team17/src/branch/GS/valve2.png)
 
     Controlled by opening and closing
 
