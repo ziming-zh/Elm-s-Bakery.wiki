@@ -45,11 +45,11 @@ The game setting is that the player is a fairy in a bakery. To satisfy the custo
 
 * Valve Type:
 
-  * Double Leave Valve :![Double](https://focs.ji.sjtu.edu.cn/git/SilverFOCS-22/p2team17/src/branch/GS/valve1.png)
+  * Double Leave Valve :![Double](images/valve1.png)
 
     Rotate with respect to the way of pushing. Note that sometimes the Valve could be pushed *Inside the wall* and never function again.
 
-  * Normal Valve: ![Normal](https://focs.ji.sjtu.edu.cn/git/SilverFOCS-22/p2team17/src/branch/GS/valve2.png)
+  * Normal Valve: ![Normal](images/valve2.png)
 
     Controlled by opening and closing
 
