@@ -1,4 +1,5 @@
-# Game Idea for p2team 17
+# Game Idea 
+### Game Proposal from p2team 17
 
 ## Group Member:  
 
