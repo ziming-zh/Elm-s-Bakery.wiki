@@ -1,4 +1,4 @@
-# Proposal Draft for Team 17
+# Game Idea for p2team 17
 
 ## Group Member:  
 
@@ -44,13 +44,13 @@ The game setting is that the player is a fairy in a bakery. To satisfy the custo
 
 * Valve Type:
 
-  * Revolving :![revolving](p2team17/image-20220625153847715.png)
+  * Double Leave Valve :![Double](https://focs.ji.sjtu.edu.cn/git/SilverFOCS-22/p2team17/src/branch/GS/valve1.png)
 
-    Rotate with respect to the shaft. Only pushing is allowed, so the standing position of the character is important. 
+    Rotate with respect to the way of pushing. Note that sometimes the Valve could be pushed *Inside the wall* and never function again.
 
-  * Normal : ![normal](p2team17/image-20220625155959376.png)
+  * Normal Valve: 
 
-    Can be opened in both sides. Commonly seen at the mouth of the  icing bag
+    Controlled by opening and closing
 
   * ...
 ## Stop Motion Video
