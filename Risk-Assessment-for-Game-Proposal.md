@@ -6,8 +6,7 @@
 
 | Feature                         | Time Estimate(h) | Fallback                                                                           |
 |---------------------------------|------------------|------------------------------------------------------------------------------------|
-| Map initialize and loading      | 3-5              | Map Format Design & basic realization of items                                     |
-| Character animation             | 3-5              | No view difference for players facing in different directions                      |
+| Character animation             | 3-5              | No view difference for player facing in different directions                      |
 | Valve manipulation              | 2-4              | Only rotation valve is involved                                                    |
 | Flow animation of magic creams  | 6-8              | Not flowing dynamically using DFS but follow a pre-defined direction               |
 | Map Design for different levels | 5-6              | 3 different maps                                                                   |
