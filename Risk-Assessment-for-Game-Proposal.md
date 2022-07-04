@@ -19,7 +19,7 @@
 ## Design
 
 | Feature                         | Time Estimate(h) | Fallback                                                     |Strategy|Size|Type|
-| ------------------------------- | ---------------- | ------------------------------------------------------------ |--|--|
+| ------------------------------- | ---------------- | ------------------------------------------------------------ |--|--|--|
 | Map Design for different levels | 5-6              | 3 different maps                                                                   |Logic Design for every level, balancing difficulty, providing hint |<100kB|png|
 | UI Design                       | 6-8              | Only basic design such as level info and current progress, no hints for the player |Page Settings, the positions of items, level prompts and hints for passing |<40kB|png|
 | Cake Design                     | 3-5              | Only different layers of cakes, no decorations such as candles                     |Cake Layers Design, candles, and other related items in a cake shop |<60kB|png|
