@@ -1,6 +1,6 @@
 # Road Map for Game Design
 ## MVP
-* Map initialize and loading  #3     
+* Map initialize and loading
 * Character animation            
 * Valve manipulation              
 * Flow animation of magic creams    
