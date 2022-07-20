@@ -15,9 +15,9 @@
 * [x] Guide levels #74
 ## Beta
 * [ ] Sound Effect
-* [ ] Map Design for different levels 
+* [ ] Map Design for different levels
 * [x] Toppings #98
-* [ ] Collection Page 
+* [ ] Collection Page  #99
 ## Release Candidate
 * [ ] Polish Visuals
 * [ ] Fix Bugs
