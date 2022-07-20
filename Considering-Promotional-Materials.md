@@ -21,14 +21,14 @@ To ensure a cohesive presentation of our game experience, story, and engagement 
 
 We understand that
 
-[x] animations are important to involve the viewers
-[x] static elements must not move in any way in an animation
-[x] we are not allowed to alter the design of the template without Kazato's formal approval
+- [x] animations are important to involve the viewers
+- [x] static elements must not move in any way in an animation
+- [x] we are not allowed to alter the design of the template without Kazato's formal approval
 ## Poster
 Our poster will be in
 
-[x] landscape format
-[ ] portrait format
+- [x] landscape format
+- [ ] portrait format
 Reminder: in an online course format it is highly recommended to prepare landscape posters as the audience will likely browse them using a screen in landscape format.
 
 Our target audience is
@@ -44,6 +44,6 @@ To help viewers better "navigate" our poster while recreating the atmosphere of 
 Trailer
 We plan to
 
-[x] Have do the voiceover in the video because
-[ ] Use a sound track from
-[x] Use and show to demonstrate the features of our game
+- [x] Have do the voiceover in the video because
+- [ ] Use a sound track from
+- [x] Use and show to demonstrate the features of our game
