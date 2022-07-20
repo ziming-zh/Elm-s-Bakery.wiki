@@ -45,6 +45,6 @@ To help viewers better "navigate" our poster while recreating the atmosphere of 
 Trailer
 We plan to
 
-- [x] Have do the voiceover in the video because we have a fascinating story about the Elf and it is really necessary for a speaker to speak it out and appeal to the emotion of the readers.
+- [x] Have do the voiceover in the video because we have a fascinating story about the Elf and it is really necessary for a speaker to speak it out and appeal to the emotion of the audience.
 - [ ] Use a sound track from
 - [x] Use and show to demonstrate the features of our game
