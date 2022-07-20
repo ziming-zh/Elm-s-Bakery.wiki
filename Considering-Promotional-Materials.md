@@ -21,7 +21,7 @@ We understand that
 
 - [x] animations are important to involve the viewers
 - [x] static elements must not move in any way in an animation
-- [x] we are not allowed to alter the design of the template without Kazato's formal approval #3
+- [x] we are not allowed to alter the design of the template without Kazato's formal approval
 
 ## Poster
 Our poster will be in
