@@ -1,8 +1,8 @@
 ## Game Introduction
-		The little Elf wants to become a Cake Master, but he always messes up with different creams, which annoys the customers. You should help the little Elf to make the right type of cake and guide him towards his Bakery Dream.
+The little Elf wants to become a Cake Master, but he always messes up with different creams, which annoys the customers. You should help the little Elf to make the right type of cake and guide him towards his Bakery Dream.
         
 ## Design Philosophy
-		The little Elf undertakes his father's cake business and hopes to restore the past glory. With the heirloom of his family business, the magic creams, the little Elf begins its journey to the cake master.
+The little Elf undertakes his father's cake business and hopes to restore the past glory. With the heirloom of his family business, the magic creams, the little Elf begins its journey to the cake master.
         
 ## Mechanics
 ### Color Merging Principle
