@@ -31,9 +31,15 @@ The player should control the move of the Elf and strategically push the valves 
 * brainstorming about leading the creams and the toppings to the exit in the correct order.
 ### Original Elements
 
-* valve-pushing mechanism is 
+* valve-pushing mechanism
 
-	Your goal is to help the little elf manipulate the valve, so as to make the creams get out in order and eventually makes the desired cake of the customers. Use the undo mechanism to trace back to a recent state if you find it irreversible to push the valve! Once successfully passing a level, you will be awarded with a more senior rank of baker, and all the new types of cake will be recorded on the collection page so as to show the progress of the little Elf.
+* toppings flow when the creams pass by
+
+* Undo mechanism that can trace back to history records
+
+* Collection page that records the experiences of Little Elf
+
+
     
     
 ## Acknowledgements
@@ -52,9 +58,9 @@ Times New Romans, Helvetica, Arial, Sans-serif, Vahika, Comic Neue Angular, QTHo
 ### Team members
 
 * Member 1:	Yang Chongye 
-* 
+ 
 * Member 2: Zhou Ziming 
-* 
+ 
 * Member 3:	Liu Qijia
 
 ### Game Inspiration
