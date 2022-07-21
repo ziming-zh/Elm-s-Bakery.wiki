@@ -1,3 +1,5 @@
+# Booklet Draft
+
 ## Background Story
 Little Elf admires his father, who is once the most renowned baker in the world. Gusteau Chef, the Top Award in bakery, is in memory of his father. However, during an accident, his father is gone. The little Elf is unwilling to living simply under the glory of his father, so he undertakes his father's cake business, and hopes to restore the past glory. With the heirloom of the Elf's family business, the magic creams, the little Elf begins its journey to the cake master.
 
@@ -30,11 +32,16 @@ The player should control the move of the Elf and strategically push the valves 
 
 ### Level 1
 
+Little Elf is a green hand now. After reading the recipes, he decided to try a relatively easy cake at first. Elf's favourite fruit is mango, straberry and cherry. Please help him to make out this cake!
 
 
 ### Level 2
 
+After months of practice, Little Elf gradually masters some techniques to make cakes, so he reopens the bakery. The first customer is a little girl who loves chocolates and she orders a mango cake with the chocolate toppings.
 
+### Level 3
+
+After years of accumulation, Little Elf's store enjoys a good reputation among the local residents. Here comes the good news! The Gusteau Chef warmly invites to Little Elf to participate in the competition. Little Elf won't miss this golden chance and he made up his mind to try the masterpiece of his father -- the supreme rosy champagne milk cake with the vanilla toppings. 
 
 ## User Experience
 ### Creator Goals
