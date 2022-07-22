@@ -68,6 +68,9 @@ After years of success, Little Elf's store enjoys a good reputation. Here comes 
 ### Fonts
 Times New Romans, Helvetica, Arial, Sans-serif, Vahika, Comic Neue Angular, QTHoboken
 
+### Music used in the trailer
+혜화동 (The harmonica version)
+
 ### Imported Packages
 * Elm-canvas
 
