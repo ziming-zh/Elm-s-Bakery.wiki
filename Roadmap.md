@@ -17,7 +17,7 @@
 * [ ] Sound Effect #101
 * [ ] Map Design for different levels #100
 * [x] Toppings #98
-* [ ] Collection Page  #99
+* [x] Collection Page  #99
 ## Release Candidate
 * [ ] Polish Visuals
 * [ ] Fix Bugs
