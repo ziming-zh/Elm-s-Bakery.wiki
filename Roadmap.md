@@ -14,7 +14,7 @@
 * [x] Undo mechanism #75
 * [x] Guide levels #74
 ## Beta
-* [ ] Sound Effect #101
+* [x] Sound Effect #101
 * [ ] Map Design for different levels #100
 * [x] Toppings #98
 * [x] Collection Page  #99
